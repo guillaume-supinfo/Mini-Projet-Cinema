@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Projet Ciné - Recherche</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <h1>Projet Ciné</h1>
+    <a href="index.html">Accueil</a> | <a href="search.html">Recherche</a>
+
+    <h2>Rechercher un film</h2>
+    <input type="text" id="recherche" oninput="nouvelleRecherche()" placeholder="Titre du film en anglais" />
+
+    <div id="resultats"></div>
+    <button onclick="pageSuivante()">Charger plus de résultats</button>
+
+    <script src="apicommun.js"></script>
+    <script src="search.js"></script>
+</body>
+
+</html>
